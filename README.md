@@ -1,6 +1,6 @@
-<p align="center"><img src="logo.svg" alt="pr00f: the two zeros are left and right level meters" width="640"></p>
+<p align="center"><img src="logo.svg" alt="pr00f.: the two zeros are left and right level meters" width="640"></p>
 
-# pr00f
+# pr00f.
 
 **A second pair of ears for your mix.**
 
@@ -20,9 +20,9 @@ Every mix will get a score out of 100. The two zeros are your left and right met
 
 | Score | Verdict |
 | --- | --- |
-| 100 | **fullpr00f** |
-| Getting there | pr00f |
-| Back to the session | 00f |
+| 100 | **fullpr00f.** |
+| Getting there | pr00f. |
+| Back to the session | 00f. |
 
 ## Roadmap
 
